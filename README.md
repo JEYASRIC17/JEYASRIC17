@@ -1,326 +1,78 @@
-<div align="center">
+\<!-- Animated Header -->
 
-<img src="./assets/banner.png" width="100%" alt="Banner"/>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:8B0000,100:0D1117&height=200&section=header&text=JEYASRI%20CHELLAPANDI&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Graduate%20%7C%20Web%20Developer&descAlignY=55&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:8B0000,100:0D1117\&height=200\&section=header\&text=JEYASRI%20CHELLAPANDI\&fontSize=38\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=Computer%20Science%20Graduate%20%7C%20Web%20Developer\&descAlignY=55\&descSize=15)" width="100%" />
+\</p>
 
-<br><br>
+\<!-- Animated Introduction -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Jeyasri+Chellapandi;Web+Developer;React+%7C+Node.js+%7C+Express.js;MongoDB+%7C+PostgreSQL;Java+for+Data+Structures+%26+Algorithms" alt="Typing SVG"/>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/jeyasrichellapandi18">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-&nbsp;
-
-<a href="https://github.com/JEYASRIC17">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=E63946&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Web+Applications;Learning+%26+Growing+Every+Day;Exploring+Modern+Web+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=E63946\&center=true\&vCenter=true\&width=550\&lines=Building+Ideas+Into+Web+Applications;Learning+%26+Growing+Every+Day;Exploring+Modern+Web+Technologies)" />
+\</p>
 
 ---
 
-# About Me
+### About Me
 
-<table>
+Hi! I'm **Jeyasri**, a Computer Science Engineering graduate passionate about web development and building practical applications.
 
-<tr>
+- Interested in Frontend and Web Development.
+- Enjoy creating responsive web applications.
+- Exploring Java and backend development.
+- Always learning something new.
 
-<td width="58%" valign="top">
+### Tech Stack
 
-### Hello!
+**Frontend Development**
 
-I'm **Jeyasri Chellapandi**, a passionate **Web Developer** who enjoys building modern, responsive and user-friendly web applications.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
+\</p>
 
-I mainly work with the **MERN Stack** and enjoy transforming ideas into practical applications with clean UI, efficient backend logic and structured databases.
+**Programming & Backend**
 
-Currently I'm strengthening my **problem-solving skills using Java** while continuously improving my web development knowledge.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,nodejs](https://skillicons.dev/icons?i=java,nodejs)" />
+\</p>
 
-### Interests
+**Databases**
 
-- Responsive Web Development
-- Backend Development
-- REST API Design
-- Database Design
-- Clean UI & UX
-- Continuous Learning
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres](https://skillicons.dev/icons?i=mysql,mongodb,postgres)" />
+\</p>
 
-</td>
+**Tools & Technologies**
 
-<td width="42%" align="center">
-
-<img src="./assets/desktop.png" width="100%" alt="Developer Workspace"/>
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# Tech Stack
-
-<table>
-
-<tr>
-
-<td align="center" width="25%">
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react"/>
-
-</td>
-
-<td align="center" width="25%">
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-
-</td>
-
-<td align="center" width="25%">
-
-### Database
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
-
-</td>
-
-<td align="center" width="25%">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=js,ts,java"/>
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# Tools I Use
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=vscode,idea,git,github"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white"/>
-
-&nbsp;
-
-<img src="https://img.shields.io/badge/Thunder_Client-6C63FF?style=for-the-badge"/>
-
-</div>
-
----
-
-# Current Focus
-
-<table>
-
-<tr>
-
-<td width="50%">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
 
 ### Currently Learning
 
-- Backend Architecture
-- PostgreSQL
-- REST API Best Practices
-- Java (Data Structures & Algorithms)
-- Writing Clean Code
+- Java Programming
+- Advanced CSS & React.js
+- Backend Development
 
-</td>
+### Featured Repositories
 
-<td width="50%">
+\<p align="center">
+&#x20; \<a href="[https://github.com/JEYASRIC17?tab=repositories](https://github.com/JEYASRIC17?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-8B0000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-8B0000?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-### Development Goals
+### GitHub Statistics
 
-- Build production-ready MERN projects
-- Improve backend architecture skills
-- Learn scalable application design
-- Contribute to open source
-- Keep learning modern technologies
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=JEYASRIC17&show_icons=true&theme=transparent&bg_color=0D1117&title_color=E63946&text_color=FFFFFF&icon_color=E63946&hide_border=true](https://github-readme-stats.vercel.app/api?username=JEYASRIC17\&show_icons=true\&theme=transparent\&bg_color=0D1117\&title_color=E63946\&text_color=FFFFFF\&icon_color=E63946\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JEYASRIC17&layout=compact&theme=transparent&bg_color=0D1117&title_color=E63946&text_color=FFFFFF&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=JEYASRIC17\&layout=compact\&theme=transparent\&bg_color=0D1117\&title_color=E63946\&text_color=FFFFFF\&hide_border=true)" /> \</p>
 
-</td>
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=JEYASRIC17&theme=dark&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=JEYASRIC17\&theme=dark\&background=0D1117\&ring=E63946\&fire=E63946\&currStreakLabel=E63946\&hide_border=true)" width="70%" /> \</p>
 
-</tr>
+### Connect With Me
 
-</table>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/jeyasrichellapandi18/](https://www.linkedin.com/in/jeyasrichellapandi18/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-8B0000?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-8B0000?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/JEYASRIC17](https://github.com/JEYASRIC17)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-8B0000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-8B0000?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
----
+\<p align="center">   \<i>"Turning curiosity into code, one project at a time."\</i> \</p>
 
-# Featured Projects
+\<!-- Footer -->
 
-> Public projects will be showcased here as they become available.
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| Portfolio Website | Personal portfolio showcasing my skills and projects. | HTML, CSS, JavaScript |
-| MERN Projects | Practical full-stack applications built while learning. | React, Node.js, Express, MongoDB |
-| Upcoming Projects | More public repositories coming soon. | In Progress |
-
----
-# GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=JEYASRIC17&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak"/>
-
-<br><br>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=JEYASRIC17&theme=tokyo-night&hide_border=true&radius=12"/>
-
-</div>
-
----
-
-# GitHub Overview
-
-<div align="center">
-
-<table>
-
-<tr>
-
-<td align="center">
-
-### Contributions
-
-Consistently improving through hands-on development, personal projects and continuous learning.
-
-</td>
-
-<td align="center">
-
-### Focus
-
-Building responsive web applications with modern frontend and backend technologies.
-
-</td>
-
-<td align="center">
-
-### Goal
-
-Write clean, maintainable and scalable code while continuously improving problem-solving skills.
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
-
----
-
-# Development Workflow
-
-<div align="center">
-
-```text
-Idea
-  │
-  ▼
-Planning
-  │
-  ▼
-UI Design
-  │
-  ▼
-Frontend Development
-  │
-  ▼
-Backend Development
-  │
-  ▼
-Database Integration
-  │
-  ▼
-Testing
-  │
-  ▼
-Deployment
-```
-
-</div>
-
----
-
-# Development Environment
-
-<div align="center">
-
-| Category | Technologies |
-|-----------|--------------|
-| Operating System | Windows |
-| Code Editor | VS Code |
-| Java IDE | IntelliJ IDEA |
-| API Testing | Thunder Client |
-| Version Control | Git & GitHub |
-| Design | Canva |
-| Database | PostgreSQL, MongoDB |
-
-</div>
-
----
-
-
-# Connect With Me
-
-<table align="center">
-<tr>
-
-<td align="center" width="220">
-
-<a href="https://www.linkedin.com/in/jeyasrichellapandi18">
-<img src="https://skillicons.dev/icons?i=linkedin" width="55"/>
-
-### LinkedIn
-
-Professional Profile
-
-</a>
-
-</td>
-
-<td align="center" width="220">
-
-<a href="https://github.com/JEYASRIC17">
-<img src="https://skillicons.dev/icons?i=github" width="55"/>
-
-### GitHub
-
-Explore My Projects
-
-</a>
-
-</td>
-
-</tr>
-</table>
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:0F172A,50:2563EB,100:38BDF8&section=footer"/>
-
-### Thanks for visiting!
-
-Building modern web applications while continuously learning new technologies.
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=JEYASRIC17&style=for-the-badge&color=blueviolet"/>
-
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:8B0000,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:8B0000,100:0D1117\&height=100\&section=footer)" width="100%" />
